@@ -1,8 +1,3 @@
-Dưới đây là nội dung đề xuất cho file `README.md` của project **Real-Time Demand Forecasting System** — viết ngắn gọn, chuyên nghiệp, và thể hiện được cả mục tiêu, tech stack, cũng như logic vận hành.
-
----
-
-```markdown
 # 📦 Real-Time Demand Forecasting System
 
 This project simulates a **real-time demand forecasting pipeline** for a retail environment using Prophet, Kafka, and Plotly Dash. It forecasts daily product sales, visualizes trends, and supports inventory or pricing decisions in dynamic retail settings.
