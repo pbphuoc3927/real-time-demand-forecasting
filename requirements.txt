@@ -1,2 +1,13 @@
-dash
+# Core
+pandas
+numpy
+matplotlib
 plotly
+dash
+prophet
+
+# (Optional - for interactive dashboard development)
+dash-bootstrap-components
+
+# (Optional - for future real-time streaming extension)
+kafka-python
